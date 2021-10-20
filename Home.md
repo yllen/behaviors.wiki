@@ -1,46 +1,46 @@
-h1. Configuration guide
+# Configuration guide
 
 * Home / Setup / General
-* *Behaviors* tab
+* **Behaviors** tab
 
-h2. New ticket
+**## New ticket**
 
 This behaviors will be applied during ticket creation.
 
-h3. Use the associated item's group :
+### Use the associated item's group:
 
 If group is not set, and an item is selected, its group will be used. This behavior already exists in GLPI. It's activation make it have priority on the next.
 
-h3. Use the requester's group :
+### Use the requester's group:
 
 If requester group is not set, and a requester is set, the first of his group is used. Le next filter can be used to filter groups when a user is member of various.
 
-h3. Use the technician's group :
+### Use the technician's group:
 
 If technical group is not set, and a technician is set, the first of his group is used. Le next filter can be used to filter groups when a user is member of various.
 
-h3. Requester mandatory
+### Requester mandatory
 
 This options set requester as a mandatory field when creating a ticket. 
 
-h3. Ticket's number format
+### Ticket's number format
 
 This option allows to define the ticket number format, among:
 
-* *Y000001* : max 1 million tickets per year, ex 2011000001
-* *Ym0001* : max 10 thousand tickets per month, ex 2011030001
-* *Ymd01* : max 1 hundred tickets per day, ex 2011032501
-* *ymd0001* : max 10 thousand tickets per day, ex 1103250001
+* **Y000001** : max 1 million tickets per year, ex 2011000001
+* **Ym0001**  : max 10 thousand tickets per month, ex 2011030001
+* **Ymd01**   : max 1 hundred tickets per day, ex 2011032501
+* **ymd0001** : max 10 thousand tickets per day, ex 1103250001
 
-h1. Be careful !!
+# Be careful !!
 If you use one of this number format, you won't be able to come back to the original number format of GLPI.
 Also you won't be able to pass from a format to other one.
 Indeed, to know the next number of ticket, it is made a select max of last id.
 
 
-h2. Update ticket
+## Update ticket
 
-h3. Duration is mandatory before ticket is solved/closed
+### Duration is mandatory before ticket is solved/closed
 
 If you try to set a ticket as solved or closed (or select a type of solution) on a ticket without duration, you will get the message:
 <pre>
@@ -48,7 +48,7 @@ Duration mandatory to solve/close a ticket
 </pre>
 You must add a task with a duration first.
 
-h3. Category is mandatory before ticket is solved/closed
+### Category is mandatory before ticket is solved/closed
 
 If you try to set a ticket as solved or closed (or select a type of solution) on a ticket without category selected, you will get the message:
 <pre>
@@ -56,7 +56,7 @@ Category mandatory to solve/close a ticket
 </pre>
 You must choose a category first.
 
-h3. Category is mandatory when you assign
+### Category is mandatory when you assign
 
 If you try to add a technician or a group of technicians in a ticket without category selected, you will get the message:
 <pre>
