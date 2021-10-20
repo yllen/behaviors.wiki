@@ -1,6 +1,6 @@
 ## Français
 
-Cette extension permet dajouter des comportements optionnels à GLPI >= 0.78.
+Cette extension permet d'ajouter des comportements optionnels à GLPI >= 0.78.
 
 * [[config-fr|Guide de configuration]] 
 
