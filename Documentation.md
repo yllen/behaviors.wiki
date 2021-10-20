@@ -2,7 +2,7 @@
 
 Cette extension permet d'ajouter des comportements optionnels à GLPI >= 0.78.
 
-* [[config-fr|Guide de configuration]] 
+[Guide de configuration](https://github.com/yllen/behaviors/wiki/Guide-de-configuration)
 
 ## English
 
