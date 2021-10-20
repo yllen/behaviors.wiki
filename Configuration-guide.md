@@ -1,5 +1,3 @@
-# Configuration guide
-
 * Home / Setup / General
 * **Behaviors** tab
 
