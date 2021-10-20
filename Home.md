@@ -8,4 +8,4 @@ Cette extension permet dajouter des comportements optionnels à GLPI >= 0.78.
 
 This plugin allows you to add optional behaviors to GLPI >= 0.78.
 
-* [[config-en|Configuration Guide]] 
+[Configuration guide](https://github.com/yllen/behaviors/wiki/English)
