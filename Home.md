@@ -1,3 +1,5 @@
+![](https://github.com/yllen/behaviors/blob/master/behaviors.png)
+
 ## Français
 
     Cette extension permet d'ajouter des comportements optionnels à GLPI.
