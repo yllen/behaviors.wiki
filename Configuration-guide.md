@@ -5,6 +5,20 @@
 
 This behaviors will be applied during ticket creation.
 
+### Ticket's number format
+
+This option allows to define the ticket number format, among:
+
+* **Y000001** : max 1 million tickets per year, ex 2011000001
+* **Ym0001**  : max 10 thousand tickets per month, ex 2011030001
+* **Ymd01**   : max 1 hundred tickets per day, ex 2011032501
+* **ymd0001** : max 10 thousand tickets per day, ex 1103250001
+
+# Be careful !!
+If you use one of this number format, you won't be able to come back to the original number format of GLPI.
+Also you won't be able to pass from a format to other one.
+Indeed, to know the next number of ticket, it is made a select max of last id.
+
 ### Use the associated item's group:
 
 If group is not set, and an item is selected, its group will be used. This behavior already exists in GLPI. It's activation make it have priority on the next.
@@ -21,19 +35,6 @@ If technical group is not set, and a technician is set, the first of his group i
 
 This options set requester as a mandatory field when creating a ticket. 
 
-### Ticket's number format
-
-This option allows to define the ticket number format, among:
-
-* **Y000001** : max 1 million tickets per year, ex 2011000001
-* **Ym0001**  : max 10 thousand tickets per month, ex 2011030001
-* **Ymd01**   : max 1 hundred tickets per day, ex 2011032501
-* **ymd0001** : max 10 thousand tickets per day, ex 1103250001
-
-# Be careful !!
-If you use one of this number format, you won't be able to come back to the original number format of GLPI.
-Also you won't be able to pass from a format to other one.
-Indeed, to know the next number of ticket, it is made a select max of last id.
 
 
 ## Update ticket
@@ -54,14 +55,6 @@ Category mandatory to solve/close a ticket
 </pre>
 You must choose a category first.
 
-### Category is mandatory when you assign
-
-If you try to add a technician or a group of technicians in a ticket without category selected, you will get the message:
-<pre>
-Category is mandatory when you assign a ticket
-</pre>
-You must choose a category first.
-
 ### Type of solution is mandatory before ticket is solved/closed
 
 If you try to set a ticket as solved or closed without a type of solution, you will get the message:
@@ -69,6 +62,14 @@ If you try to set a ticket as solved or closed without a type of solution, you w
 Type of solution mandatory to solve/close a ticket
 </pre>
 You must set a type of solution, which will automatically set ticket as solved.
+
+### Category is mandatory when you assign
+
+If you try to add a technician or a group of technicians in a ticket without category selected, you will get the message:
+<pre>
+Category is mandatory when you assign a ticket
+</pre>
+You must choose a category first.
 
 ### Description of solution is mandatory before ticket is solved/closed
 
@@ -127,11 +128,13 @@ Lock multi-actors of GLPI core
 
 You must change the states of the TO DO tasks to be allow to solve or close the ticket.
 
-
 ### Add the logged technician when solve ticket
 
-When you solve or close a ticket, the connected user is added as technician assigned
+When you solve or close a ticket, the connected user is added as an assigned technician 
 
+### Add the logged technician when adding followup
+
+When you add a followup, the connected user is added as an assigned technician if none of these technical groups are already assigned
 
 ## Inventory
 
@@ -189,6 +192,11 @@ If set to Yes
     - transfert
     - ticket
 
+    * in active entity : the object will be added in the in the entity in which the user is located
+    * in item's entity : the object will be added in the same entity as the cloned object
+    These 2 features are especially for tree multi-entities
+
+
 ## Update problem
 
 ### Type of solution is mandatory before problem is solved/closed
@@ -198,6 +206,10 @@ If you try to set a problem as solved or closed without a type of solution, you 
 Type of solution mandatory to solve/close a problem
 </pre>
 You must set a type of solution, which will automatically set problem as solved.
+
+### Refuse to solve or close a problem if this problem as some task with TO DO state
+
+You must change the states of the TO DO tasks to be allow to solve or close the problem.
 
 ## New change
 
@@ -214,4 +226,11 @@ This option allows to define the change number format, among:
 If you use one of this number format, you won't be able to come back to the original number format of GLPI.
 Also you won't be able to pass from a format to other one.
 Indeed, to know the next number of change, it is made a select max of last id.
+
+
+## Update change
+
+### Refuse to solve or close a change if this change as some task with TO DO state
+
+You must change the states of the TO DO tasks to be allow to solve or close the change.
 
