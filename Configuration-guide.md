@@ -192,8 +192,8 @@ If set to Yes
     - transfert
     - ticket
 
- -> in active entity : the object will be added in the in the entity in which the user is located
- -> in item's entity : the object will be added in the same entity as the cloned object
+ * in active entity : the object will be added in the in the entity in which the user is located
+ * in item's entity : the object will be added in the same entity as the cloned object
  These 2 features are especially for tree multi-entities
 
 
