@@ -204,9 +204,9 @@ h3. Ajout de nouveaux évènements dans les notifications du coeur
     - tranfert
     - ticket
 
-    * dans l'entité active : l'objet sera ajouté dans l'entité dans laquelle se trouve l'utilisateur
-    * dans l'entité de l'objet : l'objet sera ajouté dans la me entité que l'objet cloné
-    Ces 2 fonctionnalités sont surtout pour les multi-entités arborescentes
+ * dans l'entité active : l'objet sera ajouté dans l'entité dans laquelle se trouve l'utilisateur
+ * dans l'entité de l'objet : l'objet sera ajouté dans la me entité que l'objet cloné
+ Ces 2 fonctionnalités sont surtout pour les multi-entités arborescentes
 
 
 ## Modifier un problème 
