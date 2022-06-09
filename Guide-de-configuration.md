@@ -5,6 +5,20 @@
 
 Ces comportements affectent la création d'un nouveau ticket
 
+### Format de numérotation des tickets
+
+Cette option permet de forcer la numérotation des tickets, sous l'une des formes
+
+* **Y000001** : max 1 million de tickets par an, ex 2011000001
+* **Ym0001**  : max 10 mille tickets par mois, ex 2011030001
+* **Ymd01**   : max cent tickets par jour, ex 2011032501
+* **ymd0001** : max 10 mille ticket par jour, ex 1103250001
+
+# Attention !!
+Si vous utilisez un de ces format, il ne sera pas possible de revenir vers le format standard de GLPI.
+De même vous ne pourrez pas passer d'un format à un autre.
+En effet, pour connaitre le prochain numéro de ticket, il est fait un select max du dernier id.
+
 ### Prendre le groupe du matériel associé
 
 Si le groupe demandeur n'est pas renseigné, si un matériel est choisi, son groupe sera utilisé. Ce comportement existe déjà dans GLPI, son activation permet de le rendre prioritaire sur le suivant.
@@ -23,19 +37,6 @@ Si le groupe de compétence n'est pas renseigné, et si un technicien est choisi
 
 Cette option rend obligatoire la sélection d'un demandeur pour un ticket lors de sa création.
 
-### Format de numérotation des tickets
-
-Cette option permet de forcer la numérotation des tickets, sous l'une des formes
-
-* **Y000001** : max 1 million de tickets par an, ex 2011000001
-* **Ym0001**  : max 10 mille tickets par mois, ex 2011030001
-* **Ymd01**   : max cent tickets par jour, ex 2011032501
-* **ymd0001** : max 10 mille ticket par jour, ex 1103250001
-
-# Attention !!
-Si vous utilisez un de ces format, il ne sera pas possible de revenir vers le format standard de GLPI.
-De même vous ne pourrez pas passer d'un format à un autre.
-En effet, pour connaitre le prochain numéro de ticket, il est fait un select max du dernier id.
 
 
 ## Modifier un ticket
