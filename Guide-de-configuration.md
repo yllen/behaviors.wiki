@@ -60,14 +60,6 @@ Catégorie obligatoire pour résoudre/fermer un ticket
 </pre>
 Vous devez d'abord choisir une catégorie.
 
-### Catégorie obligatoire à l'assignation
-
-Si vous essayez d'ajouter un technicien ou un groupe de techniciens dans un ticket sans catégorie de définie, vous obtenez le message:
-<pre>
-Catégorie obligatoire lors de l'assignation
-</pre>
-Vous devez d'abord choisir une catégorie.
-
 ### Type de solution obligatoire pour résoudre/fermer un ticket
 
 Si vous essayez de marquer un ticket comme résolu ou fermé sans type de solution, vous obtenez le message:
@@ -76,6 +68,13 @@ Type de solution obligatoire pour résoudre/fermer un ticket
 </pre>
 Vous devez choisir un type de solution, ce qui marquera automatiquement le ticket comme résolu.
 
+### Catégorie obligatoire à l'assignation
+
+Si vous essayez d'ajouter un technicien ou un groupe de techniciens dans un ticket sans catégorie de définie, vous obtenez le message:
+<pre>
+Catégorie obligatoire lors de l'assignation
+</pre>
+Vous devez d'abord choisir une catégorie.
 
 ### Description de la solution obligatoire pour résoudre/fermer un ticket
 
@@ -84,7 +83,6 @@ Si vous essayez de marquer un ticket comme résolu ou fermé sans description de
 Description de la solution obligatoire pour résoudre/fermer un ticket
 </pre>
 Vous devez remplir la zone description de la solution, ce qui marquera automatiquement le ticket comme résolu.
-
 
 ### Technicien obligatoire pour résoudre/fermer un ticket
 
@@ -146,6 +144,11 @@ Tant que des tâches avec le statut "A faire" seront présentes dans le ticket, 
 Lors de la résolution ou de la clôture d'un ticket, l'utilisateur connecté est ajouté en tant que technicien assigné
 
 
+### Ajout du technicien connecté à l'ajout d'un suivi
+
+Lors de l'ajout d'un suivi, l'utilisateur connecté est ajouté en tant que technicien assigné si aucun de ces groupes techniques n'est déjà assigné
+
+
 ## Inventaire
 
 ### Supprimer la machine dans OCS lors de la purge dans GLPI
@@ -201,6 +204,10 @@ h3. Ajout de nouveaux évènements dans les notifications du coeur
     - tranfert
     - ticket
 
+    * dans l'entité active : l'objet sera ajouté dans l'entité dans laquelle se trouve l'utilisateur
+    * dans l'entité de l'objet : l'objet sera ajouté dans la me entité que l'objet cloné
+    Ces 2 fonctionnalités sont surtout pour les multi-entités arborescentes
+
 
 ## Modifier un problème 
 
@@ -212,6 +219,9 @@ Type de solution obligatoire pour résoudre/fermer un problème
 </pre>
 Vous devez choisir un type de solution, ce qui marquera automatiquement le problème comme résolu.
 
+### Empêcher la résolution/fermeture d'un problème avec des tâches au statut A faire
+
+Tant que des tâches avec le statut "A faire" seront présentes dans le problème, celui-ci ne pourra être ni résolu ni clos
 
 ## Nouveau changement
 
@@ -228,3 +238,9 @@ Cette option permet de forcer la numérotation des changements, sous l'une des f
 Si vous utilisez un de ces format, il ne sera pas possible de revenir vers le format standard de GLPI.
 De même vous ne pourrez pas passer d'un format à un autre.
 En effet, pour connaitre le prochain numéro de changement, il est fait un select max du dernier id.
+
+## Modifier un changement
+
+### Empêcher la résolution/fermeture d'un changement avec des tâches au statut A faire
+
+Tant que des tâches avec le statut "A faire" seront présentes dans le changement, celui-ci ne pourra être ni résolu ni clos
